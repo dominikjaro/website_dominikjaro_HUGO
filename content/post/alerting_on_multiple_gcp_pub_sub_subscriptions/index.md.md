@@ -4,7 +4,7 @@ date: 2026-12-06
 description: "How to consolidate Pub/Sub lag and DLQ alerts cleanly in Terraform."
 categories: ["Observability", "GCP"]
 tags: ["Terraform", "PubSub", "Alerting"]
-image: "alert.png"
+image: "alert2.jpg"
 ---
 
 Alerting for event-driven services on Google Cloud quickly turns into copy-paste sprawl 📋. Every new Pub/Sub subscription can mean another Terraform block, another static threshold, and more tuning once production traffic hits 📉.
