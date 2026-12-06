@@ -4,7 +4,7 @@ date: 2026-12-06
 description: "How to consolidate Pub/Sub lag and DLQ alerts cleanly in Terraform."
 categories: ["Observability", "GCP"]
 tags: ["Terraform", "PubSub", "Alerting"]
-image: "alert2.jpg"
+image: "pubsub.png"
 ---
 
 ## ✨ Introduction:
