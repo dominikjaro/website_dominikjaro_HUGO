@@ -7,6 +7,8 @@ tags: ["Terraform", "PubSub", "Alerting"]
 image: "alert2.jpg"
 ---
 
+## ✨ Introduction:
+
 Alerting for event-driven services on Google Cloud quickly turns into copy-paste sprawl 📋. Every new Pub/Sub subscription can mean another Terraform block, another static threshold, and more tuning once production traffic hits 📉.
 
 Recently, while setting up monitoring for subscriptions with very different traffic patterns—steady streams, spiky batch processors, and occasional config events—I hit a common issue: **one static threshold rarely fits every subscription, and dozens of separate policies get hard to maintain 🕸️.**
